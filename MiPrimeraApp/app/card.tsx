@@ -9,6 +9,9 @@ export default function Card({ titulo, children }: CardProps) {
   return (
     <View
       style={{
+        flex: 1,
+        justifyContent: "center",
+        alignItems: "center",
         borderWidth: 1,
         borderRadius: 10,
         padding: 10,
@@ -17,7 +20,7 @@ export default function Card({ titulo, children }: CardProps) {
     >
       <Image
         source={{ uri: 'https://reactnative.dev/img/tiny_logo.png' }}
-        style={{ width: 20, height: 20 }}
+        style={{ width: 60, height: 60 }}
       />
 
       <Text style={{ fontSize: 20, fontWeight: 'bold' }}>
