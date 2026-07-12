@@ -1,5 +1,5 @@
-import { Link } from "expo-router";
 import { Text, View } from "react-native";
+import Card from "./card";
 export default function Index() {
   return (
     <View
@@ -10,8 +10,18 @@ export default function Index() {
       }}
     >
       <Text>Augusto</Text>
-      <Link href="/saludo">ºIr a saludo</Link>
-      <Link href="/perfil">ºir a datos</Link>
+      
+      <Card titulo="Tarjeta Nº 1">
+        Tarjeta 1
+      </Card>
+
+      <Card titulo="Tarjeta Nº 2">
+        Tarjeta 2
+      </Card>
+
+      <Card titulo="Tarjeta Nº 3">
+        Tarjeta 3
+      </Card>
     </View>
   );
 }
