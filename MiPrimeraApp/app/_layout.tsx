@@ -1,10 +1,13 @@
 import { Stack } from "expo-router";
 import { TemaProvider } from "./temaContext";
+import { AuthProvider } from "./authContext";
 
 export default function RootLayout() {
-  return(
+  return (
     <TemaProvider>
-      <Stack screenOptions={{ headerShown: false }} />;
+      <AuthProvider>
+        <Stack screenOptions={{ headerShown: false }} />
+      </AuthProvider>
     </TemaProvider>
   );
 }
